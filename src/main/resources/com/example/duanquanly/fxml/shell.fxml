@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefHeight="760.0" prefWidth="1280.0"
+            xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.duanquanly.ui.controller.ShellController">
+
+    <!-- LEFT MENU -->
+    <left>
+        <VBox prefWidth="260" styleClass="sidebar">
+            <padding>
+                <Insets top="18" right="18" bottom="18" left="18"/>
+            </padding>
+            <spacing>12</spacing>
+
+            <VBox styleClass="card">
+                <Label text="Project Manager" styleClass="h2"/>
+                <Label fx:id="lblUser" text="user" styleClass="muted"/>
+            </VBox>
+
+            <VBox spacing="8">
+                <Button fx:id="btnProjects" text="📁 Projects" onAction="#goProjects" styleClass="navBtn"/>
+                <Button fx:id="btnDashboard" text="📊 Dashboard" onAction="#goDashboard" styleClass="navBtn"/>
+                <Button fx:id="btnMembers" text="👥 Members" onAction="#goMembers" styleClass="navBtn"/>
+            </VBox>
+
+            <Region VBox.vgrow="ALWAYS"/>
+
+            <Button text="🚪 Logout" onAction="#onLogout" styleClass="btnDanger"/>
+        </VBox>
+    </left>
+
+    <!-- TOP BAR -->
+    <top>
+        <HBox styleClass="topbar" spacing="10">
+            <padding>
+                <Insets top="12" right="18" bottom="12" left="18"/>
+            </padding>
+            <Label fx:id="lblTitle" text="Dashboard" styleClass="h1"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Label fx:id="lblHint" text="Ready" styleClass="muted"/>
+        </HBox>
+    </top>
+
+    <!-- CENTER CONTENT -->
+    <center>
+        <StackPane fx:id="contentRoot" styleClass="contentRoot"/>
+    </center>
+
+</BorderPane>

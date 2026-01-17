@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<DialogPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.duanquanly.ui.controller.ProjectDialogController"
+            styleClass="dialogRoot">
+
+    <content>
+        <VBox spacing="10" styleClass="dialogBody">
+            <padding>
+                <Insets top="14" right="14" bottom="14" left="14"/>
+            </padding>
+
+            <Label text="Project Info" styleClass="h2"/>
+
+            <Label text="Name" styleClass="label"/>
+            <TextField fx:id="txtName" promptText="Project name"/>
+
+            <Label text="Description" styleClass="label"/>
+            <TextArea fx:id="txtDesc" promptText="Short description" prefRowCount="3"/>
+
+            <Label text="Start Date (yyyy-MM-dd)" styleClass="label"/>
+            <TextField fx:id="txtStart" promptText="2026-01-17"/>
+
+            <Label fx:id="lblErr" text="" styleClass="error"/>
+        </VBox>
+    </content>
+</DialogPane>

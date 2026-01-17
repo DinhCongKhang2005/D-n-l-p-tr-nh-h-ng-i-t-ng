@@ -1,0 +1,125 @@
+/* ===== Layout blocks ===== */
+
+.page {
+    -fx-background-color: transparent;
+}
+
+.panel {
+    -fx-background-color: -panel;
+}
+
+.content {
+    -fx-background-color: -bg;
+}
+
+.sidebar {
+    -fx-background-color: -panel;
+    -fx-border-color: -stroke;
+    -fx-border-width: 0 1 0 0;
+}
+
+.topbar {
+    -fx-background-color: -bg;
+    -fx-border-color: -stroke;
+    -fx-border-width: 0 0 1 0;
+}
+
+.contentRoot {
+    -fx-background-color: -bg;
+}
+
+/* cards */
+.card {
+    -fx-background-color: -card;
+    -fx-border-color: -stroke;
+    -fx-border-radius: 16;
+    -fx-background-radius: 16;
+    -fx-padding: 14;
+}
+
+/* typography */
+.h1 {
+    -fx-font-size: 22px;
+    -fx-font-weight: 800;
+    -fx-text-fill: -text;
+}
+.h2 {
+    -fx-font-size: 16px;
+    -fx-font-weight: 700;
+    -fx-text-fill: -text;
+}
+.muted {
+    -fx-text-fill: -muted;
+    -fx-font-size: 12px;
+}
+.mutedSmall {
+    -fx-text-fill: -muted;
+    -fx-font-size: 11px;
+}
+.mono {
+    -fx-font-family: "Consolas", "JetBrains Mono", monospace;
+    -fx-text-fill: -text;
+}
+
+/* buttons */
+.button {
+    -fx-cursor: hand;
+    -fx-padding: 9 14;
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
+    -fx-font-weight: 700;
+}
+
+.btnPrimary {
+    -fx-background-color: -primary;
+    -fx-text-fill: white;
+}
+
+.btnGhost {
+    -fx-background-color: transparent;
+    -fx-text-fill: -text;
+    -fx-border-color: -stroke;
+}
+
+.btnDanger {
+    -fx-background-color: transparent;
+    -fx-text-fill: -danger;
+    -fx-border-color: -danger;
+}
+
+.navBtn {
+    -fx-background-color: transparent;
+    -fx-text-fill: -text;
+    -fx-border-color: -stroke;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 10 14;
+}
+
+.navBtnActive {
+    -fx-background-color: #1B2340;
+    -fx-text-fill: -text;
+    -fx-border-color: -primary;
+}
+
+.row {
+    -fx-padding: 6 0 0 0;
+}
+
+.error {
+    -fx-text-fill: -danger;
+    -fx-font-weight: 700;
+}
+
+.dangerText {
+    -fx-text-fill: -danger;
+    -fx-font-weight: 800;
+}
+
+/* dialog */
+.dialogRoot {
+    -fx-background-color: -bg;
+}
+
+.dialogBody {
+    -fx-background-color: -bg;
+}

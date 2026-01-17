@@ -1,0 +1,23 @@
+[
+  {
+    "id": "U1",
+    "username": "manager",
+    "password": "123",
+    "role": "MANAGER",
+    "position": "Project Manager"
+  },
+  {
+    "id": "U2",
+    "username": "dev1",
+    "password": "123",
+    "role": "MEMBER",
+    "position": "Developer"
+  },
+  {
+    "id": "U3",
+    "username": "dev2",
+    "password": "123",
+    "role": "MEMBER",
+    "position": "Developer"
+  }
+]

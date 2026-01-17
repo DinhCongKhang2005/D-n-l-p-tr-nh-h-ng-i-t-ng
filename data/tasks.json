@@ -1,0 +1,47 @@
+[
+  {
+    "id": "T1",
+    "projectId": "P1",
+    "title": "Login + Shell",
+    "description": "Layout menu trái + router",
+    "assigneeUserId": "U2",
+    "status": "IN_PROGRESS",
+    "dueDate": "2026-01-20"
+  },
+  {
+    "id": "T2",
+    "projectId": "P1",
+    "title": "CRUD Project",
+    "description": "Thêm / sửa / xoá project",
+    "assigneeUserId": "U3",
+    "status": "TODO",
+    "dueDate": "2026-01-22"
+  },
+  {
+    "id": "T3",
+    "projectId": "P1",
+    "title": "Dashboard",
+    "description": "Tiến độ + thống kê",
+    "assigneeUserId": "U2",
+    "status": "TODO",
+    "dueDate": "2026-01-24"
+  },
+  {
+    "id": "T4",
+    "projectId": "P2",
+    "title": "Design Landing",
+    "description": "UI/UX + responsive",
+    "assigneeUserId": "U2",
+    "status": "DONE",
+    "dueDate": "2026-01-05"
+  },
+  {
+    "id": "T5",
+    "projectId": "P2",
+    "title": "Tracking Events",
+    "description": "GA + event tracking",
+    "assigneeUserId": "U1",
+    "status": "IN_PROGRESS",
+    "dueDate": "2026-01-18"
+  }
+]

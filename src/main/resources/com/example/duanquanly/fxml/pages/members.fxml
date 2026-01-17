@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="640.0" prefWidth="980.0"
+            xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.duanquanly.ui.controller.MembersController">
+
+    <children>
+        <VBox AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0"
+              AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0"
+              spacing="14" styleClass="page">
+            <padding>
+                <Insets top="18" right="18" bottom="18" left="18"/>
+            </padding>
+
+            <VBox styleClass="card" spacing="10">
+                <Label text="Members Workload" styleClass="muted"/>
+
+                <TableView fx:id="tblMembers" prefHeight="560">
+                    <columns>
+                        <TableColumn fx:id="colUser" text="Username" prefWidth="220"/>
+                        <TableColumn fx:id="colRole" text="Role" prefWidth="150"/>
+                        <TableColumn fx:id="colPos" text="Position" prefWidth="220"/>
+                        <TableColumn fx:id="colCount" text="#Projects" prefWidth="120"/>
+                        <TableColumn fx:id="colProjects" text="Project Names" prefWidth="360"/>
+                    </columns>
+                </TableView>
+            </VBox>
+
+        </VBox>
+    </children>
+</AnchorPane>

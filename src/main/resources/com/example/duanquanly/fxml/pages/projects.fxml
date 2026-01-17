@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="640.0" prefWidth="980.0"
+            xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.duanquanly.ui.controller.ProjectsController">
+
+    <children>
+        <VBox AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0"
+              AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0"
+              spacing="14" styleClass="page">
+            <padding>
+                <Insets top="18" right="18" bottom="18" left="18"/>
+            </padding>
+
+            <HBox spacing="10">
+                <Button text="+ New Project" onAction="#onNewProject" styleClass="btnPrimary"/>
+                <Button text="Edit" onAction="#onEditProject" styleClass="btnGhost"/>
+                <Button text="Delete" onAction="#onDeleteProject" styleClass="btnDanger"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button text="Open Detail →" onAction="#onOpenDetail" styleClass="btnGhost"/>
+            </HBox>
+
+            <VBox styleClass="card" spacing="10">
+                <Label text="Projects List" styleClass="muted"/>
+                <TableView fx:id="tblProjects" prefHeight="500">
+                    <columns>
+                        <TableColumn fx:id="colId" text="ID" prefWidth="170"/>
+                        <TableColumn fx:id="colName" text="Name" prefWidth="340"/>
+                        <TableColumn fx:id="colStart" text="Start" prefWidth="160"/>
+                        <TableColumn fx:id="colDesc" text="Description" prefWidth="280"/>
+                    </columns>
+                </TableView>
+            </VBox>
+
+        </VBox>
+    </children>
+</AnchorPane>

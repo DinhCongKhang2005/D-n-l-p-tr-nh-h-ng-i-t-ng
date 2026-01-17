@@ -1,0 +1,16 @@
+[ {
+  "id" : "P1",
+  "name" : "App Quản Lý Dự Án",
+  "description" : "Demo Linear UI (JavaFX)",
+  "startDate" : "2026-01-10"
+}, {
+  "id" : "P2",
+  "name" : "Website Landing",
+  "description" : "Landing + tracking",
+  "startDate" : "2026-01-01"
+}, {
+  "id" : "P_b74111cb",
+  "name" : "Thiết kế ứng dụng",
+  "description" : "Thiết kế một ứng dụng cho người dùng",
+  "startDate" : "2026-10-23"
+} ]

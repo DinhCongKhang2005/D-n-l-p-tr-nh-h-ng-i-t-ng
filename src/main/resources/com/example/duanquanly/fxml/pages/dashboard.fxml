@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.Rectangle?>
+
+<AnchorPane prefHeight="640.0" prefWidth="980.0"
+            xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.duanquanly.ui.controller.DashboardController">
+
+    <children>
+        <VBox AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0"
+              AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0"
+              spacing="14" styleClass="page">
+            <padding>
+                <Insets top="18" right="18" bottom="18" left="18"/>
+            </padding>
+
+            <HBox spacing="12">
+                <VBox styleClass="card" prefWidth="320">
+                    <Label text="Tổng dự án" styleClass="muted"/>
+                    <Label fx:id="lblTotalProjects" text="0" styleClass="h1"/>
+                </VBox>
+
+                <VBox styleClass="card" prefWidth="320">
+                    <Label text="Tổng tasks" styleClass="muted"/>
+                    <Label fx:id="lblTotalTasks" text="0" styleClass="h1"/>
+                </VBox>
+
+                <VBox styleClass="card" prefWidth="320">
+                    <Label text="Tasks quá hạn" styleClass="muted"/>
+                    <Label fx:id="lblOverdue" text="0" styleClass="h1 dangerText"/>
+                </VBox>
+            </HBox>
+
+            <HBox spacing="12">
+                <VBox styleClass="card" prefWidth="480">
+                    <Label text="Tiến độ dự án (chọn project)" styleClass="muted"/>
+                    <ComboBox fx:id="cbProjects" onAction="#onChooseProject" />
+                    <ProgressBar fx:id="progress" progress="0" prefWidth="460"/>
+                    <Label fx:id="lblProgress" text="0%" styleClass="mono"/>
+                </VBox>
+
+                <VBox styleClass="card" prefWidth="480">
+                    <Label text="Thống kê trạng thái task" styleClass="muted"/>
+                    <GridPane hgap="10" vgap="8">
+                        <Label text="TODO:" styleClass="mono" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                        <Label fx:id="lblTodo" text="0" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                        <Label text="IN_PROGRESS:" styleClass="mono" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                        <Label fx:id="lblInProgress" text="0" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                        <Label text="DONE:" styleClass="mono" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                        <Label fx:id="lblDone" text="0" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+                    </GridPane>
+                </VBox>
+            </HBox>
+
+            <VBox styleClass="card" spacing="10">
+                <Label text="Danh sách dự án" styleClass="muted"/>
+                <TableView fx:id="tblProjects" prefHeight="340">
+                    <columns>
+                        <TableColumn fx:id="colId" text="ID" prefWidth="140"/>
+                        <TableColumn fx:id="colName" text="Tên dự án" prefWidth="360"/>
+                        <TableColumn fx:id="colStart" text="Start" prefWidth="160"/>
+                        <TableColumn fx:id="colProgress" text="Progress" prefWidth="200"/>
+                    </columns>
+                </TableView>
+            </VBox>
+
+        </VBox>
+    </children>
+</AnchorPane>

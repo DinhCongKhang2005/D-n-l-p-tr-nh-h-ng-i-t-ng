@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefHeight="720.0" prefWidth="1100.0"
+            xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.duanquanly.ui.controller.ProjectDetailController">
+
+    <top>
+        <VBox styleClass="topbar" spacing="6">
+            <padding>
+                <Insets top="14" right="18" bottom="14" left="18"/>
+            </padding>
+            <Label fx:id="lblProjectName" text="Project" styleClass="h1"/>
+            <Label fx:id="lblProjectDesc" text="Desc" styleClass="muted"/>
+        </VBox>
+    </top>
+
+    <center>
+        <VBox spacing="12" styleClass="page">
+            <padding>
+                <Insets top="16" right="16" bottom="16" left="16"/>
+            </padding>
+
+            <!-- progress summary -->
+            <HBox spacing="12">
+                <VBox styleClass="card" prefWidth="360" spacing="8">
+                    <Label text="Progress" styleClass="muted"/>
+                    <ProgressBar fx:id="progress" prefWidth="340" progress="0"/>
+                    <Label fx:id="lblProgress" text="0%" styleClass="mono"/>
+                    <Label fx:id="lblOverdue" text="Overdue: 0" styleClass="dangerText"/>
+                </VBox>
+
+                <VBox styleClass="card" prefWidth="700" spacing="10">
+                    <Label text="Members in Project" styleClass="muted"/>
+                    <HBox spacing="10">
+                        <Button text="+ Add Member" onAction="#onAddMember" styleClass="btnPrimary"/>
+                        <Button text="Remove Member" onAction="#onRemoveMember" styleClass="btnDanger"/>
+                    </HBox>
+
+                    <ListView fx:id="lvMembers" prefHeight="120"/>
+                </VBox>
+            </HBox>
+
+            <!-- tasks -->
+            <VBox styleClass="card" spacing="10">
+                <HBox spacing="10">
+                    <Label text="Tasks" styleClass="muted"/>
+                    <Region HBox.hgrow="ALWAYS"/>
+                    <Button text="+ New Task" onAction="#onNewTask" styleClass="btnPrimary"/>
+                    <Button text="Edit" onAction="#onEditTask" styleClass="btnGhost"/>
+                    <Button text="Delete" onAction="#onDeleteTask" styleClass="btnDanger"/>
+                </HBox>
+
+                <TableView fx:id="tblTasks" prefHeight="420">
+                    <columns>
+                        <TableColumn fx:id="colId" text="ID" prefWidth="150"/>
+                        <TableColumn fx:id="colTitle" text="Title" prefWidth="250"/>
+                        <TableColumn fx:id="colStatus" text="Status" prefWidth="140"/>
+                        <TableColumn fx:id="colAssignee" text="Assignee" prefWidth="180"/>
+                        <TableColumn fx:id="colDue" text="Due" prefWidth="140"/>
+                        <TableColumn fx:id="colDesc" text="Description" prefWidth="220"/>
+                    </columns>
+                </TableView>
+            </VBox>
+        </VBox>
+    </center>
+
+</BorderPane>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<DialogPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.duanquanly.ui.controller.TaskDialogController"
+            styleClass="dialogRoot">
+
+    <content>
+        <VBox spacing="10" styleClass="dialogBody">
+            <padding>
+                <Insets top="14" right="14" bottom="14" left="14"/>
+            </padding>
+
+            <Label text="Task Info" styleClass="h2"/>
+
+            <Label text="Title" styleClass="label"/>
+            <TextField fx:id="txtTitle" promptText="Task title"/>
+
+            <Label text="Description" styleClass="label"/>
+            <TextArea fx:id="txtDesc" promptText="Task details" prefRowCount="3"/>
+
+            <HBox spacing="10">
+                <VBox spacing="6" prefWidth="210">
+                    <Label text="Status" styleClass="label"/>
+                    <ComboBox fx:id="cbStatus"/>
+                </VBox>
+                <VBox spacing="6" prefWidth="260">
+                    <Label text="Assignee" styleClass="label"/>
+                    <ComboBox fx:id="cbAssignee"/>
+                </VBox>
+            </HBox>
+
+            <Label text="Due Date (yyyy-MM-dd)" styleClass="label"/>
+            <TextField fx:id="txtDue" promptText="2026-01-20"/>
+
+            <Label fx:id="lblErr" text="" styleClass="error"/>
+        </VBox>
+    </content>
+</DialogPane>

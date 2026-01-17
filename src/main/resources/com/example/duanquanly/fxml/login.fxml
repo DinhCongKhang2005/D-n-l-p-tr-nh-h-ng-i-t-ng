@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="720.0" prefWidth="1180.0"
+            xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.duanquanly.ui.controller.LoginController">
+
+    <children>
+        <HBox AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0"
+              AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0">
+
+            <!-- Left Branding -->
+            <VBox prefWidth="520" styleClass="panel">
+                <padding>
+                    <Insets top="40" right="40" bottom="40" left="40"/>
+                </padding>
+
+                <Label text="Project Manager" styleClass="h1"/>
+                <Label text="Linear UI • JavaFX • JSON Store" styleClass="muted"/>
+
+                <Region VBox.vgrow="ALWAYS"/>
+
+                <Label text="Tip: dùng account demo:" styleClass="muted"/>
+                <Label text="manager / 123" styleClass="mono"/>
+                <Label text="dev1 / 123" styleClass="mono"/>
+                <Label text="dev2 / 123" styleClass="mono"/>
+            </VBox>
+
+            <!-- Right Login Form -->
+            <VBox prefWidth="660" styleClass="content">
+                <padding>
+                    <Insets top="70" right="90" bottom="70" left="90"/>
+                </padding>
+                <spacing>14</spacing>
+
+                <Label text="Đăng nhập" styleClass="h2"/>
+
+                <Label text="Username" styleClass="label"/>
+                <TextField fx:id="txtUsername" promptText="vd: manager"/>
+
+                <Label text="Password" styleClass="label"/>
+                <PasswordField fx:id="txtPassword" promptText="vd: 123"/>
+
+                <HBox spacing="10" styleClass="row">
+                    <Button text="Login" onAction="#onLogin" styleClass="btnPrimary"/>
+                    <Button text="Clear" onAction="#onClear" styleClass="btnGhost"/>
+                </HBox>
+
+                <Label fx:id="lblError" text="" styleClass="error"/>
+
+                <Region VBox.vgrow="ALWAYS"/>
+
+                <Label text="© 2026 - Minimal Linear UI" styleClass="mutedSmall"/>
+            </VBox>
+
+        </HBox>
+    </children>
+</AnchorPane>

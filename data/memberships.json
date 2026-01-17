@@ -1,0 +1,8 @@
+[
+  { "id": "M1", "projectId": "P1", "userId": "U1" },
+  { "id": "M2", "projectId": "P1", "userId": "U2" },
+  { "id": "M3", "projectId": "P1", "userId": "U3" },
+
+  { "id": "M4", "projectId": "P2", "userId": "U1" },
+  { "id": "M5", "projectId": "P2", "userId": "U2" }
+]

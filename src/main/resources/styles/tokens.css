@@ -1,0 +1,87 @@
+/* ===== Linear-like tokens ===== */
+.root {
+    -fx-font-family: "Inter", "Segoe UI", "Arial";
+    -fx-font-size: 13px;
+
+    /* colors */
+    -bg: #0B0D12;
+    -panel: #0F121A;
+    -card: #121726;
+    -stroke: #1E2640;
+
+    -text: #E8ECF6;
+    -muted: #A7B0C3;
+
+    -primary: #7C5CFF;
+    -danger: #FF4D4F;
+    -ok: #2ECC71;
+}
+
+/* base */
+AnchorPane, BorderPane, StackPane, VBox, HBox {
+    -fx-background-color: -bg;
+}
+
+.label {
+    -fx-text-fill: -text;
+}
+
+.text-field, .password-field, .text-area, .combo-box {
+    -fx-background-color: -panel;
+    -fx-text-fill: -text;
+    -fx-prompt-text-fill: -muted;
+    -fx-border-color: -stroke;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+}
+
+.text-area .content {
+    -fx-background-color: -panel;
+}
+
+.progress-bar {
+    -fx-accent: -primary;
+}
+
+.table-view {
+    -fx-background-color: transparent;
+    -fx-control-inner-background: -panel;
+    -fx-table-cell-border-color: transparent;
+    -fx-border-color: -stroke;
+    -fx-border-radius: 14;
+    -fx-background-radius: 14;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: -panel;
+    -fx-border-color: -stroke;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: -muted;
+    -fx-font-size: 12px;
+}
+
+.table-row-cell {
+    -fx-background-color: -panel;
+    -fx-text-fill: -text;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #1B2340;
+}
+
+.list-view {
+    -fx-background-color: -panel;
+    -fx-border-color: -stroke;
+    -fx-border-radius: 14;
+    -fx-background-radius: 14;
+}
+
+.list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: -text;
+}
+.list-cell:selected {
+    -fx-background-color: #1B2340;
+}
